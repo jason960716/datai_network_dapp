@@ -25,7 +25,7 @@ const i = { class: "pt-36 text-white w-full", style: { "min-height": "90vh" } },
       t(
         " section is currently under development and will soon allow you to leverage your GPU power to earn "
       ),
-      e("b", null, "$NVDA"),
+      e("b", null, "$DATAI"),
       t(". "),
     ],
     -1

@@ -113,7 +113,7 @@ const K = {
   et = t(
     "div",
     null,
-    [p("Daily Earn "), t("span", { class: "text-lime-400" }, "~13 $NVDA")],
+    [p("Daily Earn "), t("span", { class: "text-lime-400" }, "~13 $DATAI")],
     -1
   ),
   ot = {
